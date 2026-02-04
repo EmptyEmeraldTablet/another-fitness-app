@@ -1,0 +1,32 @@
+/**
+ * For more details on how to configure Wrangler, refer to:
+ * https://developers.cloudflare.com/workers/wrangler/configuration/
+ */
+{
+	"$schema": "node_modules/wrangler/config-schema.json",
+	"name": "my-fitness-app",
+	"compatibility_date": "2026-01-31",
+	"main": "server/index.ts",
+	"assets": {
+		"not_found_handling": "single-page-application"
+	},
+	"observability": {
+		"enabled": true
+	},
+	"vars": {
+		"ADMIN_PASSWORD": "fitness2024"
+	},
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_name": "fitness-db",
+			"database_id": "your-database-id"
+		}
+	],
+	"kv_namespaces": [
+		{
+			"binding": "SESSIONS",
+			"id": "your-kv-namespace-id"
+		}
+	]
+}

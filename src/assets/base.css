@@ -1,0 +1,79 @@
+/* Cyber tech theme - optimized for dark environments */
+:root {
+  --vt-c-white: #ffffff;
+  --vt-c-white-soft: #f8f8f8;
+  --vt-c-white-mute: #f2f2f2;
+
+  --vt-c-black: #0a0a0a;
+  --vt-c-black-soft: #111111;
+  --vt-c-black-mute: #1a1a1a;
+
+  --vt-c-indigo: #2c3e50;
+
+  --vt-c-divider-light-1: rgba(60, 60, 60, 0.29);
+  --vt-c-divider-light-2: rgba(60, 60, 60, 0.12);
+  --vt-c-divider-dark-1: rgba(0, 255, 255, 0.3);
+  --vt-c-divider-dark-2: rgba(0, 255, 255, 0.15);
+
+  --vt-c-text-light-1: var(--vt-c-indigo);
+  --vt-c-text-light-2: rgba(60, 60, 60, 0.66);
+  --vt-c-text-dark-1: #00ffff;
+  --vt-c-text-dark-2: rgba(0, 255, 255, 0.8);
+  
+  --cyber-cyan: #00ffff;
+  --cyber-blue: #0099ff;
+  --cyber-green: #00ff41;
+  --cyber-purple: #9d00ff;
+  --cyber-orange: #ff6600;
+}
+
+/* semantic color variables for this project */
+:root {
+  --color-background: #0a0a0a;
+  --color-background-soft: #111111;
+  --color-background-mute: #1a1a1a;
+
+  --color-border: rgba(0, 255, 255, 0.2);
+  --color-border-hover: rgba(0, 255, 255, 0.5);
+
+  --color-heading: var(--cyber-cyan);
+  --color-text: rgba(0, 255, 255, 0.9);
+  --color-text-secondary: rgba(0, 255, 255, 0.6);
+
+  --section-gap: 160px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  font-weight: normal;
+}
+
+body {
+  min-height: 100vh;
+  color: var(--color-text);
+  background: var(--color-background);
+  transition:
+    color 0.5s,
+    background-color 0.5s;
+  line-height: 1.6;
+  font-family:
+    Inter,
+    -apple-system,
+    BlinkMacSystemFont,
+    'Segoe UI',
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    'Fira Sans',
+    'Droid Sans',
+    'Helvetica Neue',
+    sans-serif;
+  font-size: 15px;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
